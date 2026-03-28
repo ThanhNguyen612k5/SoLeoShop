@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eee;
+    margin: auto;
+}
+
+/* GRID 2x2 */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* FRAME */
+.frame{
+    width: 100vw;     
+    height: 100vh;    
+    position: relative;
+    overflow: hidden;
+}
+
+/* BACKGROUND FULL */
+.bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* phủ kín */
+    top: 0;
+    left: 0;
+}
+
+/* GIÀY */
+.shoe {
+    position: absolute;
+    left: 0;
+    top: 605px;
+    width: 350px;
+    margin: 0;      /* tránh bị lệch */
+    padding: 0;
+}
+/* TEXT */
+.info {
+    position: relative;
+    left: 60px;
+    top: 260px;
+}
+.t1, .t2, .t3, .price, .add{
+    font-family: 'Racing Sans One', sans-serif;
+}
+/* Nike */
+.info .t1 {
+    position: absolute;
+    top: 0px;
+    left: 60px;
+    font-size: 60px;
+}
+
+/* SOLEO */
+.info .t2 {
+    position: absolute;
+    top: 60px;
+    left: 100px;
+    font-size: 70px;
+    font-weight: 700;
+}
+
+/* Black White */
+.info .t3 {
+    position: absolute;
+    top: 130px;
+    left: 150px;
+    font-size: 60px;
+}
+.price {
+    position: absolute;
+    top: 230px;   /* chỉnh tùy ý */
+    left: 70px;
+    font-size: 50px;
+    font-weight: bold;
+    margin: 0;    /* bỏ margin */
+}
+.info .add {
+    position: absolute;
+    top: 281px;   /* dưới price */
+    left: 70px;
+    font-size: 30px;
+    padding: 5px 45px;
+    background: gold;
+}
+.info h2 {
+    font-size: 40px;
+    background: linear-gradient(90deg, #FFFFFF 0%, #D8D8D8 0%, #666666 30%);
+    
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+.info h3 {
+    font-size: 40px;
+    background: linear-gradient(90deg,#FF3030 0%, #991D1D 56%);
+    
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+.info h4 {
+    font-size: 40px;
+    background: linear-gradient(90deg,#09285A 0%, #1255c0 100%);
+    
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 20px 69px; 
+    font-size: 53px;
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;  /* không xuống dòng */
+}
+.btn.buy {
+    font-family: 'Irish Grover', cursive;
+    font-size: 36px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+}
+.buy {
+    background: gold;
+}
+
+
+
+/* MAIN riêng */
+.main .content {
+    position: absolute;
+    left: 160px;      /* X */
+    top: 260px;       /* Y */
+    width: 388px;     /* W */
+    height: 380.4px;  /* H */
+}
+
+.thumb {
+    width: 400px;
+    display: block;
+    margin-bottom: 0px;
+}
+
+
+.nav-btn {
+    position: absolute;
+    bottom: 20px;       /* sát đáy */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+}
+
+/* style riêng cho 2 nút */
+.nav-btn .btn {
+    padding: 10px 25px;
+    color: rgb(255, 77, 0);
+    font-size: 16px;
+}
